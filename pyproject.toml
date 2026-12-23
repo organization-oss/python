@@ -18,4 +18,4 @@ dev = ["build", "twine", "pytest"]
 packages = ["src/python_etl"]
 
 [project.urls]
-Homepage = "https://github.com/gardusi-gustavo/package-python"
+Homepage = "https://github.com/organization-oss/package-python"

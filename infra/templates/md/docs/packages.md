@@ -16,7 +16,7 @@ organization.
 | `py` | PyPI | `gardusi-gustavo-kit` | `from gardusi_gustavo_kit import ...` |
 | `rs` | crates.io | `gardusi-gustavo-kit` | `use gardusi_gustavo_kit::...` |
 | `cs` | NuGet | `Gardusi.Gustavo.Kit` | `using Gardusi.Gustavo.Kit;` |
-| `go` | Go proxy | `github.com/gardusi-gustavo/kit` | `import "github.com/gardusi-gustavo/kit"` |
+| `go` | Go proxy | `github.com/organization-oss/kit` | `import "github.com/organization-oss/kit"` |
 | `java` | Maven Central | `io.github.gardusi.gustavo:kit` | `import io.github.gardusi.gustavo.kit...` |
 | `rb` | RubyGems | `gardusi-gustavo-kit` | `require "gardusi-gustavo/kit"` |
 | `php` | Packagist | `gardusi-gustavo/kit` | `use Gardusi\Gustavo\Kit\...;` |

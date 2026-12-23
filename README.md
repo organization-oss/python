@@ -14,4 +14,4 @@ Reusable web ETL library: extract, transform, load.
 
 ## 📚 Durable records
 
-Active work lives in [Gitea issues](https://github.com/gardusi-gustavo/package-python/issues).
+Active work lives in [Gitea issues](https://github.com/organization-oss/package-python/issues).
